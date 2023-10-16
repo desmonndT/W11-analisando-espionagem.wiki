@@ -1,6 +1,6 @@
 _Welcome to the W11-analisando-instalação wiki!_
 # INTRODUÇÃO
-Com a crescente dependência das tecnologias digitais, a segurança da informação é um tema extremamente relevante no mundo moderno. Uma parte fundamental da segurança da informação é analisar e compreender o tráfego da rede, identificando especificamente ameaças potenciais, monitorizando a atividade e avaliando a utilização da rede. Este trabalho tem como objetivo explorar a análise do tráfego de rede em ambiente controlado, com foco na instalação do sistema operacional Windows 11.
+Com a crescente dependência das tecnologias digitais, a segurança da informação é um tema extremamente relevante no mundo moderno. Uma parte fundamental da segurança da informação é analisar e compreender o tráfego da rede, identificando especificamente ameaças potenciais, monitorizando a atividade e avaliando a utilização da rede. Este trabalho tem como objetivo explorar a análise da quantidade do tráfego de rede em ambiente controlado, com foco na instalação do sistema operacional Windows 11.
 O cenário apresentado envolve a captura e análise do tráfego de rede durante e após a instalação do sistema operacional Windows em uma máquina virtual. Os principais objetivos deste trabalho são:
 Quantificar o tráfego gerado durante uma instalação do Windows em MB ou GB.
 Obter o número de hosts e/ou IPs de destino durante a instalação.
@@ -21,20 +21,27 @@ Os resultados da captura foram salvos em um arquivo de registro para análise do
 
 # RESULTADOS E CONCLUSÃO
 O arquivo de trafego gerado ficou com 853,3MB de tamanho.
+![image](https://github.com/desmonndT/W11-analisando-espionagem/assets/27284652/7032ac64-d871-44ba-8955-7c2d4a999142)
 
 Ao todo, os hosts e/ou IP de destino somam 120 Ethernet, 337 IPv4, 68 IPv6, 992 TCP e 4237 UDP, um total de 5.754 pacotes de rede durante o processo de instalação e uso do Windows na máquina virtual.
+![image](https://github.com/desmonndT/W11-analisando-espionagem/assets/27284652/c425d516-4233-4492-88c7-098a3ee478fb)
 
 Os mais usados foram:
  48:8f:5a:a:93:0f (Ethernet): esse endereço MAC foi responsável por enviar ou receber um total de 1.112.109 pacotes.
+![image](https://github.com/desmonndT/W11-analisando-espionagem/assets/27284652/8e5f4e61-b047-472d-9d3a-06c5508bf206)
 
 O endereço IP 192.168.2.204 (IPv4) foi responsavel por  933.755 unidades de dados transmitidas ou recebidas por esse dispositivo específico.
+![image](https://github.com/desmonndT/W11-analisando-espionagem/assets/27284652/363f4d94-cdd2-4f78-aaa9-b75295cc06aa)
 
 Na rede IPv6 foram capturados 2.024 pacotes no endereço ff02::c. 
+![image](https://github.com/desmonndT/W11-analisando-espionagem/assets/27284652/2f38eeb4-68d6-49fc-b5a0-6630aa5c11ed)
 
 No TCP foram o endereço 45.227.91.64 foi o que maior  enviou/recebeu, foram 361.117 pacotes. 
+![image](https://github.com/desmonndT/W11-analisando-espionagem/assets/27284652/cc14ecc1-8d9d-4ff9-a327-9541f31c744e)
 
 
 Por fim, no UDP o endereço 104.237.170.34 foi o que maior  enviou/recebeu, foram 53.795 pacotes. 
+![image](https://github.com/desmonndT/W11-analisando-espionagem/assets/27284652/c1801d31-0893-4b7f-a72c-311924702c31)
 
 
 _Versão do Windows testada: Windows 11 2022 | versão 22H2_
