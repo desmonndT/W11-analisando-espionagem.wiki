@@ -6,7 +6,7 @@ Quantificar o tráfego gerado durante uma instalação do Windows em MB ou GB.
 Obter o número de hosts e/ou IPs de destino durante a instalação.
 Verificar os hosts e/ou IPs mais comumente usados ​​como alvos durante esse processo. 
 A metodologia envolve a instalação de um software de virtualização, a criação de uma máquina virtual Windows e a configuração da captura de pacotes durante o processo de instalação. Para realizar a captura de pacotes, utilizaremos o Wireshark, uma ferramenta bem conhecida para análise de tráfego de rede e escreveremos detalhadamente as etapas para configurar o ambiente de captura e realizar a análise do tráfego. 
-Este trabalho destaca a importância da análise de tráfego de rede como uma ferramenta fundamental na manutenção da segurança e eficácia das redes de computadores e serve como um guia prático para a realização desse tipo de análise em ambientes controlados.
+Esse projeto foi proposto pelo professor [_**Paulo Henrique Sousa Barbosa**_](https://github.com/agenteph) na disciplina de Segurança de Redes do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). Projeto feito por [Thiago Queiroz Nascimento](https://github.com/desmonndT).
 
 
 # METODOLOGIA
