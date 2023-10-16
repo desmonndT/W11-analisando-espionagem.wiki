@@ -8,6 +8,7 @@ Verificar os hosts e/ou IPs mais comumente usados ​​como alvos durante esse 
 A metodologia envolve a instalação de um software de virtualização, a criação de uma máquina virtual Windows e a configuração da captura de pacotes durante o processo de instalação. Para realizar a captura de pacotes, utilizaremos o Wireshark, uma ferramenta bem conhecida para análise de tráfego de rede e escreveremos detalhadamente as etapas para configurar o ambiente de captura e realizar a análise do tráfego. 
 Este trabalho destaca a importância da análise de tráfego de rede como uma ferramenta fundamental na manutenção da segurança e eficácia das redes de computadores e serve como um guia prático para a realização desse tipo de análise em ambientes controlados.
 
+
 # METODOLOGIA
 Neste estudo, visamos analisar a possível espionagem no sistema operacional Windows, durante e após a instalação, por meio da captura de pacotes de rede em uma máquina virtual. Para alcançar esse objetivo, os seguintes passos foram seguidos:
 
@@ -36,3 +37,8 @@ No TCP foram o endereço 45.227.91.64 foi o que maior  enviou/recebeu, foram 361
 Por fim, no UDP o endereço 104.237.170.34 foi o que maior  enviou/recebeu, foram 53.795 pacotes. 
 
 
+_Versão do Windows testada: Windows 11 2022 | versão 22H2_
+_Processador: Intel© Core™ i7-6500U CPU @ 2.50GHz × 2_
+_Memória ram: 16GB_
+_Placa de vídeo: Intel Corporation Skylake GT2 [HD Graphics 520]
+_Sistema operacioal: Linux Mint 21.2 "Victoria"_
