@@ -1,4 +1,4 @@
-_Welcome to the W11-analisando-espionagem wiki!_
+_Welcome to the W11-analisando-instalação wiki!_
 # INTRODUÇÃO
 Com a crescente dependência das tecnologias digitais, a segurança da informação é um tema extremamente relevante no mundo moderno. Uma parte fundamental da segurança da informação é analisar e compreender o tráfego da rede, identificando especificamente ameaças potenciais, monitorizando a atividade e avaliando a utilização da rede. Este trabalho tem como objetivo explorar a análise do tráfego de rede em ambiente controlado, com foco na instalação do sistema operacional Windows 11.
 O cenário apresentado envolve a captura e análise do tráfego de rede durante e após a instalação do sistema operacional Windows em uma máquina virtual. Os principais objetivos deste trabalho são:
